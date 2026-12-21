@@ -5,7 +5,7 @@
 1. Clone the repository:
 
    ```bash
-   git clone [<repository-url>](https://github.com/KHUSHI-AGARWAL-1/Leegality_Store.git)
+    git clone https://github.com/KHUSHI-AGARWAL-1/Leegality_Store.git
    ```
 
 2. Install dependencies:
